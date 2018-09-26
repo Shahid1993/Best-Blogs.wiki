@@ -1,0 +1,1 @@
+* [Dissolving Limiting Beliefs](https://www.stevepavlina.com/blog/2012/07/dissolving-limiting-beliefs/)
