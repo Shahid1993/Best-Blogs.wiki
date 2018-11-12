@@ -2,4 +2,6 @@
 
 * [The most important non-programming skills for programmers](https://medium.freecodecamp.org/the-most-important-non-programming-skills-for-programmers-d39fadc1a0fa)
 
-* 
+* [How to encrypt your entire life in less than an hour](https://medium.freecodecamp.org/tor-signal-and-beyond-a-law-abiding-citizens-guide-to-privacy-1a593f2104c3)
+
+*
