@@ -8,4 +8,16 @@
 
 * [Understanding RPC Vs REST For HTTP APIs](https://www.smashingmagazine.com/2016/09/understanding-rest-and-rpc-for-http-apis/)
 
-* 
+* [HATEOAS](https://en.wikipedia.org/wiki/HATEOAS)  
+
+* [Evolving HTTP APIs](https://www.mnot.net/blog/2012/12/04/api-evolution)
+
+* [Improve Performance](https://developers.google.com/tasks/performance#partial)
+
+* [OData](https://www.odata.org/) - the best way to REST
+
+* [{json:api}]() - A specification for building APIs in JSON
+
+* [5 Reasons to Use Protocol Buffers Instead of JSON For Your Next Service](https://codeclimate.com/blog/choose-protocol-buffers/)
+
+* []()
